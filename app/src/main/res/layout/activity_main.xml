@@ -21,13 +21,13 @@
         <ImageView
             android:layout_width="160dp"
             android:layout_height="160dp"
-            android:src="@drawable/account_svgrepo_com"/>
+            android:src="@drawable/account_svgrepo_com"
+            android:fillColor="@color/white"
+            />
 
         <EditText
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="32dp"
-            android:layout_marginStart="32dp"
             android:layout_marginTop="32dp"
             android:background="@drawable/rounded_corner"
             android:padding="18dp"
@@ -48,7 +48,7 @@
                 android:padding="18dp"
                 android:inputType="text"
                 android:id="@+id/login_input"
-                android:layout_margin="32dp"
+                android:layout_marginTop="32dp"
                 />
             <Button
                 android:layout_width="match_parent"
@@ -59,6 +59,7 @@
                 android:padding="18dp"
                 android:textSize="20sp"
                 android:id="@+id/login_btn"
+                android:layout_marginTop="32dp"
                 />
             <TextView
                 android:layout_width="wrap_content"
