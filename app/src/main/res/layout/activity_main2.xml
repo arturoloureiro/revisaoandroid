@@ -5,7 +5,9 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     tools:context=".MainActivity2"
-    android:id="@+id/main">
+    android:id="@+id/main"
+    android:layout_gravity="center_horizontal"
+    >
     <View
         android:layout_width="match_parent"
         android:layout_height="200dp"
@@ -39,8 +41,8 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"/>
     <GridLayout
-        android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:id="@+id/grid"
         android:columnCount="2"
         android:rowCount="4"
@@ -51,6 +53,7 @@
         android:layout_marginTop="-80dp"
         android:layout_marginStart="24dp"
         android:layout_marginEnd="24dp"
+        android:foregroundGravity="center_horizontal"
         >
         <androidx.cardview.widget.CardView
             android:layout_width="150dp"
